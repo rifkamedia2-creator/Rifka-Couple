@@ -1,0 +1,5 @@
+{
+  "name": "Couple Product Photo Generator",
+  "description": "Upload individual photos of a male and female product, and this app will use AI to generate a beautiful, professional 'couple' product photo featuring both items together.",
+  "requestFramePermissions": []
+}
